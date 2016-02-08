@@ -40,7 +40,7 @@ Damit das Unterprojekt auch als solches erkannt wird, müssen wir noch manuell d
 </matcher>
 ```
 
-Anschließend muss das Hauptprojekt mit F5 refresht werden.
+Anschließend muss das Hauptprojekt mit **F5** refresht werden.
 
 So wie auch die anderen Unterprojekte, braucht unser neues Projekt eine eigene "build.gradle".
 Diese legen wir nun mit folgendem Inhalt an:
