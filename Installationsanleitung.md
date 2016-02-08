@@ -11,5 +11,6 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 * Rechtsklick auf das "-core"-Projekt im Package Explorer
 * Auswahl "Build Path" -> "Configure Build Path" 
 * "Add External JARs" im Reiter "Libraries" klicken und die EEA-Jar auswählen
+* Zum Schluss im Reiter "Order and Export" das Häkchen für das aktuelle Projekt setzen
 
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
