@@ -54,7 +54,7 @@ project.ext.assetsDir = new File("../core/assets");
 
 eclipse {
     project {
-        name = appName + "-test2"
+        name = appName + "-test"
         linkedResource name: 'assets', type: '2', location: 'PARENT-1-PROJECT_LOC/core/assets'
     }
 }
