@@ -11,6 +11,8 @@ Die Konzepte aus EEA wurden übernommen. Anders als EEA setzt EEA2 nicht mehr au
 
 ![](https://github.com/sebastiankreutzer/eea/blob/master/cd.png?raw=true)
 
+![](https://github.com/sebastiankreutzer/eea/blob/master/actions.png?raw=true)
+
 ### Entity
 Eine Entity ist im Grunde erstmal nur eine langweilige Einheit. Sie wird als solche noch nicht gemalt und hat auch noch keine Logik.
 Allerdings ist die Entity bereits positionier- und skallierbar.
