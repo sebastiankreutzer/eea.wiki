@@ -6,3 +6,14 @@ LibGdx ist ein sehr umfangreiches und mächtiges 3D-Rendering Framework. Es unte
 ## Warum EEA2
 EEA ist in der Version 2. Die Vorgängerversion wurde von Alexander Jandousek und Timo Bähr geschrieben.
 Die Konzepte aus EEA wurden übernommen. Anders als EEA setzt EEA2 nicht mehr auf Slick, sondern auf libgdx.
+
+## Überblick über das Framework
+### Entity
+Eine Entity ist im Grunde erstmal nur eine langweilige Einheit. Sie wird als solche noch nicht gemalt und hat auch noch keine Logik.
+Allerdings ist die Entity bereits positionier- und skallierbar.
+
+### Event
+
+
+### Action
+
