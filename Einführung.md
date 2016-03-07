@@ -12,8 +12,14 @@ Die Konzepte aus EEA wurden übernommen. Anders als EEA setzt EEA2 nicht mehr au
 Eine Entity ist im Grunde erstmal nur eine langweilige Einheit. Sie wird als solche noch nicht gemalt und hat auch noch keine Logik.
 Allerdings ist die Entity bereits positionier- und skallierbar.
 
-### Event
+### Besondere Entities
+**ImageRenderComponent** für die Darstellung von einem Bild
+**TextRenderComponent** zeigt schrift an
 
+### Event
+**Events lösen Actions aus**. Events sind beispielsweise Tastatureingaben oder Mausbewegungen. Eine kleine Ausnahme ist das Loop-event, welches immer wieder auslöst. Ein Event kann aber auch bei Kollision von zwei Entities auslösen. Ein Event beinhaltet allerdings keine Logik, welche die Behandlung dieser Events beschreibt. Sogenannte Event-Handler werden in EEA2 mit Actions umgesetzt. Events können auch kombiniert und negiert werden. Ein AND-Event löst nur dann aus, wenn zwei ihm gegebenen Events zeitgleich auslösen. Analog verhalten sich OR und NOT Events. 
 
 ### Action
+Eine Action kann an ein Event hinzugefügt werden. Die Action beschreibt, was passieren soll, wenn ein Event ausgelöst wird. So sorgt eine **MoveAction** dafür, dass eine Entity verschoben wird. 
+
 
