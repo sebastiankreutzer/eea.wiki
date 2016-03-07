@@ -8,6 +8,9 @@ EEA ist in der Version 2. Die Vorgängerversion wurde von Alexander Jandousek un
 Die Konzepte aus EEA wurden übernommen. Anders als EEA setzt EEA2 nicht mehr auf Slick, sondern auf libgdx.
 
 ## Überblick über das Framework
+
+![](https://github.com/sebastiankreutzer/eea/blob/master/cd.png?raw=true)
+
 ### Entity
 Eine Entity ist im Grunde erstmal nur eine langweilige Einheit. Sie wird als solche noch nicht gemalt und hat auch noch keine Logik.
 Allerdings ist die Entity bereits positionier- und skallierbar.
