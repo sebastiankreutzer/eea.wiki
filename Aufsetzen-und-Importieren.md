@@ -7,7 +7,7 @@ Beim Aufsetzen der Entwicklungsumgebung kann die Installation des Android SDK we
 
 ## Importieren eines bestehenden Projekts
 Wenn bereits ein vollständig kofiguriertes libGDX-Projekt vorliegt, kann dieses direkt mit Eclipse importiert werden.
-Damit die Projektdateien korrekt geladen werden können, wird dazu lediglich das Gradle-Plugin gebraucht. Ein aktueller Link zur entsprechenden Update site findet sich ebenfalls in der [libGDX Dokumentation](https://github.com/libgdx/libgdx/wiki/Setting-up-your-Development-Environment-%28Eclipse%2C-Intellij-IDEA%2C-NetBeans%29).
+Damit die Projektdateien korrekt geladen werden können, wird dazu lediglich das Gradle-Plugin benötigt. Ein aktueller Link zur entsprechenden Update site findet sich ebenfalls in der [libGDX Dokumentation](https://github.com/libgdx/libgdx/wiki/Setting-up-your-Development-Environment-%28Eclipse%2C-Intellij-IDEA%2C-NetBeans%29).
 
 Anschließend wird das Projekt mit folgenden Schirtten importiert:
 * "File" -> "Import" -> "General" -> "Existing Projects"
