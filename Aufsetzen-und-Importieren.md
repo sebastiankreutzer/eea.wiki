@@ -23,3 +23,8 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 * Zum Schluss im Reiter "Order and Export" das Häkchen für die Jar setzen
 
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
+
+## Ausführung
+Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
+Mit Rechtsklick -> "Run As" -> "Java Application" wird das Programm gestartet.
+
