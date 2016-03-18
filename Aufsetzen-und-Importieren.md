@@ -28,3 +28,6 @@ Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [h
 Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
 Mit Rechtsklick -> "Run As" -> "Java Application" wird das Programm gestartet.
 
+## Troubleshooting
+Treten bei der Ausführung Fehler auf, weil Assets nicht geladen werden können, liegt das vermutlich daran, dass das Asset-Verzeichnis nicht korrekt verlinkt ist. Dies kann einfach behoben werden indem ein symbolischer Link von "*-desktop/assets" auf "*-core/assets" erstellt wird.
+
