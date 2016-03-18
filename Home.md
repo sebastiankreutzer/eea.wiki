@@ -1,6 +1,6 @@
 ## Guides
 
 * [Einführung](Einführung)
-* [Installationsanleitung](Installationsanleitung)
+* [Aufsetzen und Importieren](Aufsetzen und Importieren)
 * [Programmieren](Programmieren)
 * [Unit Tests](Unit-Tests)
