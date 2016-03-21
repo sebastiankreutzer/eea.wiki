@@ -74,3 +74,23 @@ Es soll der Zustand gewechselt werden, wenn die Maus über dem Button ist **und*
     new_Game_Entity.addComponent(changeStateEvent);
 
 Das obige Listing tut genau dies. Am Anfang wird ein Event erzeugt, das Auslöst, wenn die Maus geklickt und die Maus überhalb des Buttons ist. Anschließend wird eine ChangeStateAction angelegt. Noch haben die Events und die Actions nichts miteinander zu tun. Nun muss dem Event mitgeteilt werden, welche Action sie auszulösen hat. Dies macht **addAction(Action action)**. Beachte, dass man hier mehrere Actions hinzufügen kann. Zuletzt wird das Entity wieder dem Entitymanager übergeben.
+
+## Entitäten zur Laufzeit hinzufügen und bewegen
+Wir möchten nun den Wassertropfen zur Laufzeit hinzufügen. Anschließend soll dieser nach unten
+„fallen“.Wir sorgen zunächst dafür, dass an einer zufällig gewählten Position der Wassertropfen erscheint. Wenn also ein Mausklick im Spielfenster erfolgt, so soll eine **selbst definierte Action** ausgeführt werden, die den
+Wassertropfen erzeugt.
+
+Gehen wir in die init() Methode der Klasse GamplayState. Dort wird die Hilfsmethode createDropByClick(..) aufgerufen. Diese wird im Folgenden erläutert:
+    
+    Entity mouseClickedListener = new Entity("Mouse_Clicked_Listener");
+    // Wenn man mit der Maus klickt, dann sollen neue Tropfen erzeugt werden
+    MouseClickedEvent mouseClicked = new MouseClickedEvent();
+    mouseClicked.addAction(new CreateDropAction(em, game, bucket, this, mouseClicked));
+    mouseClickedListener.addComponent(mouseClicked);
+    em.addEntity(mouseClickedListener);
+
+Am Anfang wird wie gewohnt eine Entity erzeugt. Das ist nichts neues. Danach fügen wir eine **CreateDropAction** hinzu. Diese Action ist selbst definiert. Anschließend geht es wie gewohnt weiter.
+
+### Implementieren einer eigenen Action
+Hierbei gibt es im Grunde nicht viel zu beachten. Der Schlüssel ist in der act(float delta) Methode. Diese Methode wird aufgerufen, wenn das Event ausgelöst wurde. Das delta gibt an, wie lange es her ist, dass diese Methode aufgerufen wurde. 
+
