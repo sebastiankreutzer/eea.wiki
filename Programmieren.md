@@ -94,3 +94,4 @@ Am Anfang wird wie gewohnt eine Entity erzeugt. Das ist nichts neues. Danach fü
 ### Implementieren einer eigenen Action
 Hierbei gibt es im Grunde nicht viel zu beachten. Der Schlüssel ist in der act(float delta) Methode. Diese Methode wird aufgerufen, wenn das Event ausgelöst wurde. Das delta gibt an, wie lange es her ist, dass diese Methode aufgerufen wurde. 
 
+In dieser Action ist es auch möglich neue Entities **zur Laufzeit hinzuzufügen**. Dies geschieht auf genau die gleiche Art und Weise wie sie vorne besprochen worden ist.
