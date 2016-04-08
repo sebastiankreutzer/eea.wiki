@@ -10,3 +10,7 @@ Das Gradle-Plugin für Eclipse kann von folgender Update-Site installiert werden
  * Für Eclipse < 4.4: [http://dist.springsource.com/release/TOOLS/gradle](http://dist.springsource.com/release/TOOLS/gradle)
 
 Eine Anleitung für die Installation von Plugins gibt es z.B. [hier](http://agile.csc.ncsu.edu/SEMaterials/tutorials/install_plugin/index_v35.html).
+
+## Importieren des Projekts
+
+Nun, da Gradle installiert ist, kann das bestehende Projekt, welches als .zip-Archiv vorliegen sollte in Eclipse importiert werden.
