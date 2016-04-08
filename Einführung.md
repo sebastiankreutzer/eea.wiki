@@ -1,6 +1,6 @@
 ## Überblick über das Framework
 
-EEA2 bietet verschiedene vorgefertigte Klassen die es dem Nutzer erlauben schnell und einfach eine lauffähige Applikation zu erstellen und zu füllen. Eine Reihe von abstrakten Klassen, in der Regel durch das Präfix EEA gekennzeichnte, koennen dazu als Vorlage für die eigene, konkrete Implementation genutzt werden.
+EEA2 bietet verschiedene vorgefertigte Klassen die es dem Nutzer erlauben schnell und einfach eine lauffähige Applikation zu erstellen und zu füllen. Eine Reihe von abstrakten Klassen, in der Regel durch das Präfix "EEA" gekennzeichnte, können dazu als Vorlage für die eigene, konkrete Implementation genutzt werden.
 Die folgenden Abschnitte sollen einen Überblick über die unterschiedlichen Klassentypen und deren Anwendungszweck geben.
 
 ### Entity
