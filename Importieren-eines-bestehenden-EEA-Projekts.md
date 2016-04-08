@@ -19,9 +19,9 @@ Nun kann das bestehende Projekt, welches als .zip-Archiv vorliegen sollte, in Ec
 
 Dazu sind folgende Schritte auszuführen:
 * Entpacken des des .zip-Archivs
-* _File_ -> _Import_ -> _Gradle_ -> _Gradle Project_
-* Auswahl von des korrekten Ordners und _"Build Model"_ klicken
-* Projekte anwählen und mit _"Finish"_ bestätigen
+* `File -> Import -> Gradle -> Gradle Project`
+* Auswahl von des korrekten Ordners und `Build Model` klicken
+* Projekte anwählen und mit `Finish` bestätigen
 
 ### Struktur eines Projekts
 
