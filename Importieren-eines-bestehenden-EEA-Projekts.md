@@ -8,4 +8,5 @@ Gradle kümmert sich darum, dass die von libGDX verwendeten Bibliotheken automat
 Das Gradle-Plugin für Eclipse kann von folgender Update-Site installiert werden:
  * Für Eclipse >= 4.4: [http://dist.springsource.com/snapshot/TOOLS/gradle/nightly](http://dist.springsource.com/snapshot/TOOLS/gradle/nightly)
  * Für Eclipse < 4.4: [http://dist.springsource.com/release/TOOLS/gradle](http://dist.springsource.com/release/TOOLS/gradle)
+
 Eine Anleitung für die Installation von Plugins gibt es z.B. [hier](http://agile.csc.ncsu.edu/SEMaterials/tutorials/install_plugin/index_v35.html).
