@@ -8,7 +8,7 @@ Die Installation wird ausführlich in der libGDX-Dokumentation beschrieben.
 ## Aufsetzen eines neuen libGDX-Projekts
 Um mit EEA arbeiten zu können, muss zuerst ein neues libGDX-Projekt aufgestzt werden. Von uns wird die Verwendung von Eclipse empfohlen, allerdings können auch andere IDEs genutzt werden. Eine Anleitung dazu findet sich unter [https://libgdx.badlogicgames.com/documentation.html](https://libgdx.badlogicgames.com/documentation.html).  
 Beim Aufsetzen der Entwicklungsumgebung kann die Installation des Android SDK weggelassen werden, da sich EEA auf Desktopanwendungen beschränkt.  
-Informationen zur Projektstruktur findet sich [hier](Importieren eines bestehenden EEA Projekts).
+Informationen zur Projektstruktur findet sich [hier](Importieren eines bestehenden EEA Projekts#struktur-eines-projekts).
 
 ## Einbinden der EEA-Jar (Eclipse)
 Wenn ein neues libGDX-Projekt aufgesetzt und in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden. Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
