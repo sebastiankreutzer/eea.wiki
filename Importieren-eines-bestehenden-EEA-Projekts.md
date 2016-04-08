@@ -15,17 +15,18 @@ Eine Anleitung für die Installation von Plugins gibt es z.B. [hier](http://agil
 
 ### Import des Gradle-Projekts
 
-Nun, da Gradle installiert ist, kann das bestehende Projekt, welches als .zip-Archiv vorliegen sollte, in Eclipse importiert werden.  
+Nun kann das bestehende Projekt, welches als .zip-Archiv vorliegen sollte, in Eclipse importiert werden.
+
 Dazu sind folgende Schritte auszuführen:
-* Entpacken des des .zip-Archivs
-* "File" -> "Import" -> "Gradle" -> "Gradle Project"
+* **Entpacken** des des .zip-Archivs
+* _File_ -> _Import_ -> _Gradle_ -> _Gradle Project_
 * Auswahl von des korrekten Ordners und "Build Model" klicken
 * Projekte anwählen und mit "Finish" bestätigen
 
 ### Struktur eines Projekts
 
 libGDX verwendet eine spezielle Projektstruktur, um verschiedene Teile des Programms voneinander zu trennen.
-Da es möglich ist für verschiedene Zielplattformen zu entwickeln wird für jede Plattform ein eigenes Unterprojekt erstellt.
+Da es möglich ist für verschiedene Zielplattformen zu entwickeln, wird für jede Plattform ein eigenes Unterprojekt erstellt.
 Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei Projektname mit dem tatsächlichen Name zu erstzen ist).
 
 * **Projektname**: Dies ist das übergeordnete Projekt, dass die anderen Unterprojekte enthält.
