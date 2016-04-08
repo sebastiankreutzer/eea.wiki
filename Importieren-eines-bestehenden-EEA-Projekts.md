@@ -27,7 +27,7 @@ Dazu sind folgende Schritte auszuführen:
 
 libGDX verwendet eine spezielle Projektstruktur, um verschiedene Teile des Programms voneinander zu trennen.
 Da es möglich ist für verschiedene Zielplattformen zu entwickeln, wird für jede Plattform ein eigenes Unterprojekt erstellt.
-Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei Projektname mit dem tatsächlichen Name zu erstzen ist).
+Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei "_Projektname_" mit dem tatsächlichen Name zu erstzen ist).
 
 * **Projektname**: Dies ist das übergeordnete Projekt, dass die anderen Unterprojekte enthält.
 * **Projektname-core**: Hier findet sich der eigentliche Programmcode, der übergreifend auf jeder Plattform genutzt wird.
