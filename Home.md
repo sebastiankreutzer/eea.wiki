@@ -1,6 +1,10 @@
-## Guides
+## Allgemeines
 
 * [Einführung](Einführung)
-* [Aufsetzen und Importieren](Aufsetzen und Importieren)
 * [Programmieren](Programmieren)
+
+## Für Teilnehmer des JSF-Praktikums
+* [Aufsetzen und Importieren](Aufsetzen und Importieren)
 * [Unit Tests](Unit-Tests)
+
+## Für FOP-Teilnehmer
