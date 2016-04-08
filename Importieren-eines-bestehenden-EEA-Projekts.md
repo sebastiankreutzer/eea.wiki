@@ -51,4 +51,4 @@ Die Main-Methode zum Ausführen des Projekts befindet sich im _-desktop_-Projekt
 Mit `Rechtsklick -> Run As -> Java Application` wird das Programm gestartet.
 
 ## Troubleshooting
-Treten bei der Ausführung Fehler auf, weil Assets nicht geladen werden können, liegt das vermutlich daran, dass das Asset-Verzeichnis nicht korrekt verlinkt ist. Dies kann einfach behoben werden indem ein symbolischer Link von "*-desktop/assets" auf "*-core/assets" erstellt wird.
+Treten bei der Ausführung Fehler auf, weil Assets nicht geladen werden können, liegt das vermutlich daran, dass das Asset-Verzeichnis nicht korrekt verlinkt ist. Dies kann einfach behoben werden indem ein symbolischer Link von "Projektname-desktop/assets" auf "Projektname-core/assets" erstellt wird.
