@@ -39,16 +39,16 @@ Wenn das Projekt erfolgreich in Eclipse importiert wurde, kann nun die EEA-Bibli
 Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
 
 Diese kann dann mit folgenden Schritten eingebunden werden:
-* Rechtsklick auf das "_-core_"-Projekt im Package Explorer
-* Auswahl "_Build Path_" -> "_Configure Build Path_" 
-* "_Add External JARs_" im Reiter "_Libraries_" klicken und die EEA-Jar auswählen
-* Zum Schluss im Reiter "_Order and Export_" das Häkchen für die Jar setzen
+* Rechtsklick auf das _-core_-Projekt im Package Explorer
+* Auswahl `Build Path -> Configure Build Path` 
+* `Add External JARs` im Reiter `Libraries` klicken und die EEA-Jar auswählen
+* Zum Schluss im Reiter `Order and Export` das Häkchen für die Jar setzen
 
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
 
 ## Ausführung
-Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").  
-Mit _Rechtsklick_ -> "_Run As_" -> "_Java Application_" wird das Programm gestartet.
+Die Main-Methode zum Ausführen des Projekts befindet sich im _-desktop_-Projekt (standardmäßig unter dem Namen "DesktopLauncher").  
+Mit `Rechtsklick -> Run As -> Java Application` wird das Programm gestartet.
 
 ## Troubleshooting
 Treten bei der Ausführung Fehler auf, weil Assets nicht geladen werden können, liegt das vermutlich daran, dass das Asset-Verzeichnis nicht korrekt verlinkt ist. Dies kann einfach behoben werden indem ein symbolischer Link von "*-desktop/assets" auf "*-core/assets" erstellt wird.
