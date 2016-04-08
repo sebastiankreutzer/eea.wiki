@@ -32,10 +32,11 @@ Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei Projek
 * **Projektname-core**: Hier findet sich der eigentliche Programmcode, der übergreifend auf jeder Plattform genutzt wird.
 * **Projektname-desktop**: Das Desktop-Projekt enthält einen "DesktopLauncher", der das Spiel auf dem Computer ausführt.
 * **Projektname-test**: Hier befinden sich Tests, die in einer eigenenen Umgebung augführt werden müssen und deshalb ihr eigenes Unterprojekt haben.
-  
 
-### Einbinden der EEA-Jar (Eclipse)
-Wenn ein neues libGDX-Projekt aufgesetzt und in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden. Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
+### Einbinden der EEA-Jar
+Wenn das Projekt erfolgreich in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden.  
+Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
+
 Diese kann dann mit folgenden Schritten eingebunden werden:
 * Rechtsklick auf das "-core"-Projekt im Package Explorer
 * Auswahl "Build Path" -> "Configure Build Path" 
@@ -45,7 +46,7 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
 
 ## Ausführung
-Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
+Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").  
 Mit Rechtsklick -> "Run As" -> "Java Application" wird das Programm gestartet.
 
 ## Troubleshooting
