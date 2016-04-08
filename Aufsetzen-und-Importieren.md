@@ -23,5 +23,5 @@ Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [h
 
 ## Ausführung
 Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
-Mit Rechtsklick -> "Run As" -> "Java Application" wird das Programm gestartet.
+Mit `Rechtsklick -> Run As -> Java Application` wird das Programm gestartet.
 
