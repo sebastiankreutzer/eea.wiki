@@ -11,6 +11,7 @@ libGDX ist ein sehr umfangreiches und mächtiges Spiele Framework. Es unterstüt
 * [Einführung](Einführung)
 * [Programmieren](Programmieren)
 * [Importieren eines bestehenden EEA-Projekts](Importieren eines bestehenden EEA Projekts)
+* [Export und Weitergabe eines EEA Projekts](Export und Weitergabe eines EEA Projekts)
 
 ##Für Teilnehmer des JSF-Praktikums
 * [Aufsetzen und Importieren](Aufsetzen und Importieren)
