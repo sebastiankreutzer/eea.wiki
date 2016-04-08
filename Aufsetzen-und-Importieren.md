@@ -2,7 +2,7 @@
 Voraussetzung für die Verwendung von EEA ist eine aktuelle Version des Java JDKs (min. Version 7).
 
 ## Aufsetzen eines neuen libGDX-Projekts
-Das EEA-Framework baut auf libGDX auf. Um mit EEA arbeiten zu können, muss deshalb zuerst ein neues libGDX-Projekt aufgestzt werden. Von uns wird die Verwendung von Eclipse empfohlen, allerdings können auch andere IDEs genutzt werden. Eine Anleitung dazu findet sich unter [https://libgdx.badlogicgames.com/documentation.html](https://libgdx.badlogicgames.com/documentation.html).
+Das EEA-Framework baut auf libGDX auf. Um mit EEA arbeiten zu können, muss deshalb zuerst ein neues libGDX-Projekt aufgestzt werden. Von uns wird die Verwendung von Eclipse empfohlen, allerdings können auch andere IDEs genutzt werden. Eine Anleitung dazu findet sich unter [https://libgdx.badlogicgames.com/documentation.html](https://libgdx.badlogicgames.com/documentation.html).  
 Beim Aufsetzen der Entwicklungsumgebung kann die Installation des Android SDK weggelassen werden, da sich EEA auf Desktopanwendungen beschränkt.
 
 ## Importieren eines bestehenden Projekts
