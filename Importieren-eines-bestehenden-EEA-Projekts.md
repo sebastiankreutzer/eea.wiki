@@ -30,7 +30,7 @@ Da es möglich ist für verschiedene Zielplattformen zu entwickeln, wird für je
 Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei "_Projektname_" mit dem tatsächlichen Name zu ersetzen ist).
 
 * **Projektname**: Dies ist das übergeordnete Projekt, dass die anderen Unterprojekte enthält.
-* **Projektname-core**: Hier findet sich der eigentliche Programmcode, der übergreifend auf jeder Plattform genutzt wird.
+* **Projektname-core**: Hier befindet sich der eigentliche Programmcode, der übergreifend auf jeder Plattform genutzt wird.
 * **Projektname-desktop**: Das Desktop-Projekt enthält einen "DesktopLauncher", der das Spiel auf dem Computer ausführt.
 * **Projektname-test**: Hier befinden sich Tests, die in einer eigenenen Umgebung augführt werden müssen und deshalb ihr eigenes Unterprojekt haben.
 
@@ -39,10 +39,10 @@ Wenn das Projekt erfolgreich in Eclipse importiert wurde, kann nun die EEA-Bibli
 Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
 
 Diese kann dann mit folgenden Schritten eingebunden werden:
-* Rechtsklick auf das "-core"-Projekt im Package Explorer
-* Auswahl "Build Path" -> "Configure Build Path" 
-* "Add External JARs" im Reiter "Libraries" klicken und die EEA-Jar auswählen
-* Zum Schluss im Reiter "Order and Export" das Häkchen für die Jar setzen
+* Rechtsklick auf das "_-core_"-Projekt im Package Explorer
+* Auswahl "_Build Path_" -> "_Configure Build Path_" 
+* "_Add External JARs_" im Reiter "_Libraries_" klicken und die EEA-Jar auswählen
+* Zum Schluss im Reiter "_Order and Export_" das Häkchen für die Jar setzen
 
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
 
