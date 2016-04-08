@@ -18,10 +18,10 @@ Eine Anleitung für die Installation von Plugins gibt es z.B. [hier](http://agil
 Nun kann das bestehende Projekt, welches als .zip-Archiv vorliegen sollte, in Eclipse importiert werden.
 
 Dazu sind folgende Schritte auszuführen:
-* **Entpacken** des des .zip-Archivs
+* Entpacken des des .zip-Archivs
 * _File_ -> _Import_ -> _Gradle_ -> _Gradle Project_
-* Auswahl von des korrekten Ordners und "Build Model" klicken
-* Projekte anwählen und mit "Finish" bestätigen
+* Auswahl von des korrekten Ordners und _"Build Model"_ klicken
+* Projekte anwählen und mit _"Finish"_ bestätigen
 
 ### Struktur eines Projekts
 
