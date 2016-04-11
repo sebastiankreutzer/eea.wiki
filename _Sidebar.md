@@ -1,5 +1,5 @@
 ### Inhaltsverzeichnis
-* [Home] Übersicht
+* [Home](Übersicht)
 * a
     * c
     * d
