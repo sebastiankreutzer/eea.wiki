@@ -1,6 +1,8 @@
 ### Inhaltsverzeichnis
 * [Übersicht](Home)
-* a
+* für FOP Teilnehmer
     * c
     * d
-* b
+* für JSF Teilnehmer
+    * e
+    * f
