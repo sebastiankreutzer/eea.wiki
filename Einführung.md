@@ -10,7 +10,7 @@ Allerdings ist die Entity bereits positionier- und skallierbar.
 ### Components
 Components erweitern Entities um ihre gewünschten Funktionen. Sie können in jedem update() Zyklus ausgewertet werden um beispielsweise eine Entity zu bewegen. Eine Entity kann beliebig viele Components besitzen. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAComponent erben.
 
-![](https://github.com/sebastiankreutzer/eea/blob/master/cd.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/blob/master/eeaComponents.png?raw=true)
 
 #### Besondere Components
 Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur eine Component dieser Art besitzen:
