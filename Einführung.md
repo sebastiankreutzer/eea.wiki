@@ -27,8 +27,11 @@ Eine Action kann an ein Event hinzugefügt werden. Die Action beschreibt, was pa
 
 ![](https://github.com/sebastiankreutzer/eea/blob/master/actions.png?raw=true)
 
+## Statische Klassen
+Die folgenden Klassen werden von EEA2 während der Programmlaufzeit genau ein mal Instanziiert, auf sie kann über statische Methoden zugegriffen werden. Es ist nicht nötig weiter Instanzen zu erzeugen. Soweit möglich sind die Klassen von EEA2 so angelegt, dass die Verwendung der folgenden Klassen nicht nötig ist.
+
 ### ResourceManager
-Diese Klasse ermöglicht das Laden von sogenannten Assets (Bilder, Audiodateien, etc.) sowie das Öffnen, Lesen und Schreiben von Textdateien. Die Instanz dieser Klasse ist über die statische Methode ```getResourceManager()``` der EEAGame Klasse zu erreichen.
+Diese Klasse ermöglicht das Laden von sogenannten Assets (Bilder, Audiodateien, etc.) sowie das Öffnen, Lesen und Schreiben von Textdateien. Die Instanz dieser Klasse ist über die statische Methode ```getResourceManager()``` der ```EEAGame``` Klasse zu erreichen.
 
 ### GraphicsEEA
-Diese Klasse bietet einige Funktionen und Hilfsfunktionen, die mit der graphischen Darstellung zusammenhängen. Dies umfasst beispielsweise ShapeRendering, Koordintatentransformation und FPS-Ausgabe. Die Instanz dieser Klasse ist über die statische Methode ```getGraphics()``` der EEAGame Klasse zu erreichen.
+Diese Klasse bietet einige Funktionen und Hilfsfunktionen, die mit der graphischen Darstellung zusammenhängen. Dies umfasst beispielsweise ShapeRendering, Koordinatentransformation und FPS-Ausgabe. Die Instanz dieser Klasse ist über die statische Methode ```getGraphics()``` der ```EEAGame``` Klasse zu erreichen.
