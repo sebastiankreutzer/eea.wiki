@@ -26,3 +26,9 @@ Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur ei
 Eine Action kann an ein Event hinzugefügt werden. Die Action beschreibt, was passieren soll, wenn ein Event ausgelöst wird. So sorgt eine MoveAction dafür, dass eine Entity verschoben wird. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAAction erben.
 
 ![](https://github.com/sebastiankreutzer/eea/blob/master/actions.png?raw=true)
+
+### ResourceManager
+Diese Klasse ermöglicht das Laden von sogenannten Assets (Bilder, Audiodateien, etc.) sowie das Öffnen, Lesen und Schreiben von Textdateien. Die Instanz dieser Klasse ist über die statische Methode ```getResourceManager()``` der EEAGame Klasse zu erreichen.
+
+### GraphicsEEA
+Diese Klasse bietet einige Funktionen und Hilfsfunktionen, die mit der graphischen Darstellung zusammenhängen. Dies umfasst beispielsweise ShapeRendering, Koordintatentransformation und FPS-Ausgabe. Die Instanz dieser Klasse ist über die statische Methode ```getGraphics()``` der EEAGame Klasse zu erreichen.
