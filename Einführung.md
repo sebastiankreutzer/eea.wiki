@@ -32,19 +32,26 @@ Die ```EEARenderComponent``` bietet eine Vorlage für Components zur Darstellung
 	*AnimationRenderComponent - für animierte Bildersequenzen
 	*ShapeRenderComponent - zum Zeichnen von geometrischen Figuren
 
-**EEACollisionTriggerComponent**
-Eine ```EEACollisionTriggerComponent``` bestimmt das Kollisionsverhalten einer Entity, sind aber nicht für Kollisionserkennung oder Kollisionsbehandlung zuständig (sondern z.B. ein ```CollisionEvent``` und dessen ```EEAAction```). Die vorgefertigten Klassen sind:
+**EEACollisionComponent**
+Eine ```EEACollisionComponent``` bestimmt das Kollisionsverhalten einer Entity, sind aber nicht für Kollisionserkennung oder Kollisionsbehandlung zuständig (sondern z.B. ein ```CollisionEvent``` und dessen ```EEAAction```). Die vorgefertigten Klassen sind:
 	*NoCollisionComponent - keine Kollision, der Standardtyp
-	*RectangleCollisionComponent/RectangleTriggerComponent - für rechteckige Entities
-	*CircleCollisionComponent/CircleTriggerComponent - für runde Entities
-	*BorderCollisionComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
-Dabei unterscheiden sich die Trigger und Collision Klassen das erstere nur einseitige Kollisionserkennung, d.h. der Trigger kann eine Kollision mit einem Collider feststellen aber nicht umgekehrt.
+	*RectangleColliderComponent/RectangleTriggerComponent - für rechteckige Entities
+	*CircleColliderComponent/CircleTriggerComponent - für runde Entities
+	*BorderColliderComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
+Dabei unterscheiden sich die Trigger und Collider Klassen das erstere nur einseitige Kollisionserkennung, d.h. der Trigger kann eine Kollision mit einem Collider feststellen aber nicht umgekehrt.
 
-### Event
-**Events lösen Actions aus**. Events sind spezielle Components und beispielsweise Tastatureingaben oder Mausbewegungen. Eine kleine Ausnahme ist das Loop-event, welches immer wieder auslöst. Ein Event kann aber auch bei Kollision von zwei Entities auslösen. Ein Event beinhaltet allerdings keine Logik, welche die Behandlung dieser Events beschreibt. Sogenannte Event-Handler werden in EEA2 mit Actions umgesetzt. Events können auch kombiniert und negiert werden. Ein AND-Event löst nur dann aus, wenn zwei ihm gegebenen Events zeitgleich auslösen. Analog verhalten sich OR und NOT Events. 
+### EEAEvent
+**Events lösen Actions aus**. ```EEAEvents``` sind spezielle ```EEAComponents``` die auf Ereignisse auslösen, beispielsweise Tastatureingaben, Mausbewegungen, nach einem Zeitinterval oder bei detektierung einer Kollision. Eine kleine Ausnahme ist das ```LoopEvent```, welches immer wieder auslöst.
+Ein Event selbst beinhaltet allerdings keine Logik, welche die Behandlung dieser Events, das sogennante Event Handling, beschreibt. Dies wird in EEA2 mit ```EEAAction``` die dem Event hinzugefügt werden umgesetzt.
+Events können auch kombiniert und negiert werden. Ein AND-Event löst nur dann aus, wenn zwei ihm gegebenen Events zeitgleich auslösen. Analog verhalten sich OR und NOT Events. 
 
-### Action
-Eine Action kann an ein Event hinzugefügt werden. Die Action beschreibt, was passieren soll, wenn ein Event ausgelöst wird. So sorgt eine MoveAction dafür, dass eine Entity verschoben wird. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAAction erben.
+### EEAInputEvent
+Diese Klasse bietet Methoden um Infomationen bezüglich der Eingabe abzufragen, etwa die ob eine bestimmte Taste gedrückt ist oder die Maus bewegt wurde.
+
+### EEAAction
+Eine ```EEAAction``` kann an ein ```EEAEvent``` hinzugefügt werden. Sie beschreibt dann, was passieren soll, wenn das Event ausgelöst wird. So sorgt eine MoveAction dafür, dass eine Entity verschoben wird.
+Besondere Actions sind ```DestroyEntityAction```, welche die Entity zerstört, und ```ChangeStateAction```, welche den Wechsel in einen neuen ```EEAGameState``` ausgelöst. Bei diesen Actions wird die Evaluation der restlichen Events und im zweiten Fall auch der restlichen Entities unterbrochen. Dies sollte bei der Reihenfolge des Hinzufügens, die auch die Reihenfolge der Auswertung bestimmt, beachtet werden.
+Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAAction erben.
 
 ![](https://github.com/sebastiankreutzer/eea/blob/master/documentation/actions.png?raw=true)
 
