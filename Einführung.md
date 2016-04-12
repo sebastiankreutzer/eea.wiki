@@ -3,6 +3,9 @@
 EEA2 bietet verschiedene vorgefertigte Klassen die es dem Nutzer erlauben schnell und einfach eine lauffähige Applikation zu erstellen und zu füllen. Eine Reihe von abstrakten Klassen, in der Regel durch das Präfix "EEA" gekennzeichnte, können dazu als Vorlage für die eigene, konkrete Implementation genutzt werden.
 Die folgenden Abschnitte sollen einen Überblick über die unterschiedlichen Klassentypen und deren Anwendungszweck geben.
 
+### EEAGame
+Die ```EEAGame``` Klasse dient als Vorlage für ein mit dem EEA2 Framework erstelltes Spiel. Sie initialisiert die von libGDX bereitgstellte Objekte beziehungsweise die darauf aufbauende EEA2 Klassen, dies sind insbesonder ```GraphicsEEA``` und ```ResourceManager```. Sie bietet einen statischen Zugriff auf die Instanzen dieser Klasse.
+
 ### Entity
 Eine Entity ist im Grunde erstmal ein leeres Hüllenobjekt. Sie wird als solche noch nicht gemalt und hat auch noch keine Logik. Dies wird durch hinzufügen von Components, Events und Actions erreicht.
 Allerdings ist die Entity bereits positionier- und skallierbar.
@@ -10,7 +13,7 @@ Allerdings ist die Entity bereits positionier- und skallierbar.
 ### Components
 Components erweitern Entities um ihre gewünschten Funktionen. Sie können in jedem update() Zyklus ausgewertet werden um beispielsweise eine Entity zu bewegen. Eine Entity kann beliebig viele Components besitzen. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAComponent erben.
 
-![](https://github.com/sebastiankreutzer/eea/blob/master/eeaComponents.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/blob/master/documentation/eeaComponents.png?raw=true)
 
 #### Besondere Components
 Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur eine Component dieser Art besitzen:
@@ -25,7 +28,7 @@ Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur ei
 ### Action
 Eine Action kann an ein Event hinzugefügt werden. Die Action beschreibt, was passieren soll, wenn ein Event ausgelöst wird. So sorgt eine MoveAction dafür, dass eine Entity verschoben wird. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAAction erben.
 
-![](https://github.com/sebastiankreutzer/eea/blob/master/actions.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/blob/master/documentation/actions.png?raw=true)
 
 ## Statische Klassen
 Die folgenden Klassen werden von EEA2 während der Programmlaufzeit genau ein mal Instanziiert, auf sie kann über statische Methoden zugegriffen werden. Es ist nicht nötig weiter Instanzen zu erzeugen. Soweit möglich sind die Klassen von EEA2 so angelegt, dass die Verwendung der folgenden Klassen nicht nötig ist.
