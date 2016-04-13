@@ -27,17 +27,17 @@ Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur ei
 
 **EEARenderComponent**
 Die ```EEARenderComponent``` bietet eine Vorlage für Components zur Darstellung einer Entity. Die vorgefertigten Klassen sind:
-	*ImageRenderComponent - zum Rendern von Bildern
-	*TextRenderComponent - zum Darstellen von Text
-	*AnimationRenderComponent - für animierte Bildersequenzen
-	*ShapeRenderComponent - zum Zeichnen von geometrischen Figuren
+* ImageRenderComponent - zum Rendern von Bildern
+* TextRenderComponent - zum Darstellen von Text
+* AnimationRenderComponent - für animierte Bildersequenzen
+* ShapeRenderComponent - zum Zeichnen von geometrischen Figuren
 
 **EEACollisionComponent**
 Eine ```EEACollisionComponent``` bestimmt das Kollisionsverhalten einer Entity, sind aber nicht für Kollisionserkennung oder Kollisionsbehandlung zuständig (sondern z.B. ein ```CollisionEvent``` und dessen ```EEAAction```). Die vorgefertigten Klassen sind:
-	*NoCollisionComponent - keine Kollision, der Standardtyp
-	*RectangleColliderComponent/RectangleTriggerComponent - für rechteckige Entities
-	*CircleColliderComponent/CircleTriggerComponent - für runde Entities
-	*BorderColliderComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
+* NoCollisionComponent - keine Kollision, der Standardtyp
+* RectangleColliderComponent/RectangleTriggerComponent - für rechteckige Entities
+* CircleColliderComponent/CircleTriggerComponent - für runde Entities
+* BorderColliderComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
 Dabei unterscheiden sich die Trigger und Collider Klassen das erstere nur einseitige Kollisionserkennung, d.h. der Trigger kann eine Kollision mit einem Collider feststellen aber nicht umgekehrt.
 
 ### EEAEvent
