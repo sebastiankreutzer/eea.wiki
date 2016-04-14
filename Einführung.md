@@ -18,9 +18,9 @@ Sie hat auch noch keine Logik, dies wird durch hinzufügen von ```EEAComponent``
 Ein ```EntityManager``` verwaltet alle Entities eines ```EEAGameState``` Objekts, er sorgt für die Rendern und Updaten der Entities und bietet außerdem Methoden zur Kollisionserkennung.
 
 ### EEAComponent
-Components erweitern Entities um ihre gewünschten Funktionen. Sie können in jedem update() Zyklus ausgewertet werden um beispielsweise eine Entity zu bewegen. Eine Entity kann beliebig viele Components besitzen. Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAComponent erben.
+Components erweitern Entities um ihre gewünschten Funktionen. Sie können in jedem update() Zyklus ausgewertet werden um beispielsweise eine Entity zu bewegen.
 
-![](https://github.com/sebastiankreutzer/eea/blob/master/documentation/eeaComponents.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/wiki/resources/EEAComponents.png?raw=true)
 
 #### Besondere Components
 Diese Components erfüllen einen besonderen Zweck, eine Entity kann immer nur eine Component dieser Art besitzen:
@@ -31,6 +31,8 @@ Die ```EEARenderComponent``` bietet eine Vorlage für Components zur Darstellung
 * TextRenderComponent - zum Darstellen von Text
 * AnimationRenderComponent - für animierte Bildersequenzen
 * ShapeRenderComponent - zum Zeichnen von geometrischen Figuren
+
+![](https://github.com/sebastiankreutzer/eea/wiki/resources/EEARenderComponents.png?raw=true)
 
 **EEACollisionComponent**
 Eine ```EEACollisionComponent``` bestimmt das Kollisionsverhalten einer Entity, sind aber nicht für Kollisionserkennung oder Kollisionsbehandlung zuständig (sondern z.B. ein ```CollisionEvent``` und dessen ```EEAAction```). Die vorgefertigten Klassen sind:
@@ -50,6 +52,9 @@ Events können auch kombiniert und negiert werden. Ein AND-Event löst nur dann 
 
 ### EEAInputEvent
 Diese Klasse bietet Methoden um Infomationen bezüglich der Eingabe abzufragen, etwa die ob eine bestimmte Taste gedrückt ist oder die Maus bewegt wurde.
+
+
+![](https://github.com/sebastiankreutzer/eea/wiki/resources/EEAEvents.png?raw=true)
 
 ### EEAAction
 Eine ```EEAAction``` kann an ein ```EEAEvent``` hinzugefügt werden. Sie beschreibt dann, was passieren soll, wenn das Event ausgelöst wird. So sorgt eine MoveAction dafür, dass eine Entity verschoben wird.
