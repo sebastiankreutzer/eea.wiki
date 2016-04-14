@@ -40,6 +40,9 @@ Eine ```EEACollisionComponent``` bestimmt das Kollisionsverhalten einer Entity, 
 * BorderColliderComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
 Dabei unterscheiden sich die Trigger und Collider Klassen das erstere nur einseitige Kollisionserkennung, d.h. der Trigger kann eine Kollision mit einem Collider feststellen aber nicht umgekehrt.
 
+![](https://github.com/sebastiankreutzer/eea.wiki/blob/master/resources/EEACollisionComponents.png?raw=true)
+
+
 ### EEAEvent
 **Events lösen Actions aus**. ```EEAEvents``` sind spezielle ```EEAComponents``` die auf Ereignisse auslösen, beispielsweise Tastatureingaben, Mausbewegungen, nach einem Zeitinterval oder bei detektierung einer Kollision. Eine kleine Ausnahme ist das ```LoopEvent```, welches immer wieder auslöst.
 Ein Event selbst beinhaltet allerdings keine Logik, welche die Behandlung dieser Events, das sogennante Event Handling, beschreibt. Dies wird in EEA2 mit ```EEAAction``` die dem Event hinzugefügt werden umgesetzt.
