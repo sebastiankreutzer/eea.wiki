@@ -40,7 +40,7 @@ Eine ```EEACollisionComponent``` bestimmt das Kollisionsverhalten einer Entity, 
 * BorderColliderComponent/BorderTriggerComponent - für Entities die eine Begrenzung darstellen sollen
 Dabei unterscheiden sich die Trigger und Collider Klassen das erstere nur einseitige Kollisionserkennung, d.h. der Trigger kann eine Kollision mit einem Collider feststellen aber nicht umgekehrt.
 
-![](https://github.com/sebastiankreutzer/eea.wiki/blob/master/resources/EEACollisionComponents.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/wiki/resources/EEACollisionComponents.png?raw=true)
 
 
 ### EEAEvent
