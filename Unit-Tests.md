@@ -1,5 +1,5 @@
 # Unit Tests
-EEA-Projekte könnnen mit jUnit getestet werden. Dies ist allerdings nur mit dem Headless-Backend möglich, da das Spiel gestartet werden muss, ohne die grafische Oberfläche anzuzeigen.
+EEA-Projekte könnnen mit JUnit getestet werden. Dies ist allerdings nur mit dem _Headless-Backend_ möglich, da das Spiel gestartet werden muss, ohne die grafische Oberfläche anzuzeigen.
 
 ## Anlegen eines neuen Unterprojekts
 Da das Desktop-Projekt bereits ein anderes Backend verwendet, muss ein neues Unterprojekt angelegt werden.
@@ -71,7 +71,7 @@ task afterEclipseImport(description: "Post processing after project generation",
 }
 ```
 
-Zu guter letzt muss Gradle aufgerufen werden, um die fehlenden Abhängigkeiten zu laden:
+Zu guter Letzt muss Gradle aufgerufen werden, um die fehlenden Abhängigkeiten zu laden:
 * `Rechtsklick` auf das Unterprojekt
 * `Gradle -> Refresh All`
  
