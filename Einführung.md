@@ -61,7 +61,7 @@ Eine ```EEAAction``` kann an ein ```EEAEvent``` hinzugefügt werden. Sie beschre
 Besondere Actions sind ```DestroyEntityAction```, die die Entity zerstört, und ```ChangeStateAction```, die den Wechsel in einen neuen ```EEAGameState``` ausgelöst. Bei diesen Actions wird die Evaluation der restlichen Events und im zweiten Fall auch der restlichen Entities unterbrochen. Dies sollte bei der Reihenfolge des Hinzufügens, die auch die Reihenfolge der Auswertung bestimmt, beachtet werden.
 Die folgende Grafik bietet eine Übersicht der von EEA2 bereitgestellten Klassen die von EEAAction erben.
 
-![](https://github.com/sebastiankreutzer/eea/wiki/documentation/actions.png?raw=true)
+![](https://github.com/sebastiankreutzer/eea/wiki/resources/actions.png?raw=true)
 
 ## Statische Klassen
 Die folgenden Klassen werden von EEA2 während der Programmlaufzeit genau ein mal instanziiert, auf sie kann über statische Methoden zugegriffen werden. Es ist nicht nötig, weitere Instanzen zu erzeugen. Soweit möglich sind die Klassen von EEA2 so angelegt, dass die Verwendung der folgenden Klassen nicht nötig ist.
