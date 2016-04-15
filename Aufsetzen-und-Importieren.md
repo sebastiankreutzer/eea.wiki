@@ -1,5 +1,5 @@
 # Installation
-Voraussetzung für die Verwendung von EEA ist eine aktuelle Version des Java JDKs (min. Version 7).
+Voraussetzung für die Verwendung von EEA ist eine aktuelle Version des Java JDKs (mindestens Version 7).
 
 ## Anmerkungen zu libGDX
 EEA basiert auf dem libGDX-Framework und verwendet daher auch das Buildsystem [Gradle](http://gradle.org/).
@@ -24,4 +24,3 @@ Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [h
 ## Ausführung
 Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
 Mit `Rechtsklick -> Run As -> Java Application` wird das Programm gestartet.
-
