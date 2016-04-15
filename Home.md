@@ -1,7 +1,7 @@
 ## Allgemeines
 
 # EEA2 - EntityEventAction2
-EEA2 ist der Nachfolger des von Alexander Jandousek und Timo Bähr entwickelten EEA Frameworks und für das FOP Programmier-Praktikum der TU Darmstadt vorgesehen. Dementsprechend soll es Studenten im ersten Semester auch ohne umfangreiche Programmiererfahrung die Möglichkeit bieten einfache Spiele intuitiv und produktiv zu erstellen. Statt auf Slick2D basiert die neue Version auf dem libGDX Framework von <http://www.badlogicgames.com/>.
+EEA2 ist der Nachfolger des von Alexander Jandousek und Timo Bähr entwickelten EEA Frameworks und für das FOP Programmier-Praktikum der TU Darmstadt vorgesehen. Dementsprechend soll es Studenten im ersten Semester auch ohne umfangreiche Programmiererfahrung die Möglichkeit bieten, einfache Spiele intuitiv und produktiv zu erstellen. Statt auf Slick2D basiert die neue Version auf dem libGDX Framework von <http://www.badlogicgames.com/>.
 
 ##Übersicht (für FOP-Teilnehmer)
 
