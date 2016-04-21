@@ -21,6 +21,9 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 
 Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
 
+## Nutzung von EEA
+Um die Funktionen von EEA nutzen zu können muss noch in der im _-core_-Projekt erzeugten Klasse, standardmäßig "%NameDesSpiels%.java", die Vererbung geändert werden. Statt von ```ApplicationListener``` soll von ```EEAGame``` geerbt werden, welches wiederum selbst von ```ApplicationListener``` erbt.
+
 ## Ausführung
-Die Main-Methode zum Ausführen des Projekts befindet sich im "-desktop"-Projekt (standardmäßig unter dem Namen "DesktopLauncher").
+Die Main-Methode zum Ausführen des Projekts befindet sich im _-desktop_-Projekt (standardmäßig in der Klasse "DesktopLauncher.java").
 Mit `Rechtsklick -> Run As -> Java Application` wird das Programm gestartet.
