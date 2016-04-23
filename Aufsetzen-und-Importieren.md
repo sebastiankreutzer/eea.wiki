@@ -11,7 +11,7 @@ Beim Aufsetzen der Entwicklungsumgebung kann die Installation des Android SDK we
 Informationen zur Projektstruktur findet sich [hier](Importieren eines bestehenden EEA Projekts#struktur-eines-projekts).
 
 ## Einbinden der EEA-Jar (Eclipse)
-Wenn ein neues libGDX-Projekt aufgesetzt und in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden. Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
+Wenn ein neues libGDX-Projekt aufgesetzt und in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden. Dazu muss die aktuelle Jar heruntergeladen werden, die auf der Kursseite bereitgestellt wird.
 
 Diese kann dann mit folgenden Schritten eingebunden werden:
 * Rechtsklick auf das _-core_-Projekt im Package Explorer
@@ -19,7 +19,7 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 * `Add External JARs` im Reiter `Libraries` klicken und die EEA-Jar auswählen
 * Zum Schluss im Reiter `Order and Export` das Häkchen für die Jar setzen
 
-Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
+Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können ebenfalls auf der Kursseite heruntergeladen und dann im gleichen Menü gesetzt werden.
 
 ## Nutzung von EEA
 Um die Funktionen von EEA nutzen zu können muss noch in der im _-core_-Projekt erzeugten Klasse, standardmäßig "%NameDesSpiels%.java", die Vererbung geändert werden. Statt von ```ApplicationListener``` soll von ```EEAGame``` geerbt werden, welches wiederum selbst von ```ApplicationListener``` erbt.
