@@ -36,7 +36,7 @@ Folgende Projekte sollten nach dem Import in Eclipse sichtbar sein (wobei "_Proj
 
 ### Einbinden der EEA-Jar
 Wenn das Projekt erfolgreich in Eclipse importiert wurde, kann nun die EEA-Bibliothek hinzugefügt werden.  
-Dazu muss die aktuelle Jar [hier](TODO) heruntergeladen werden.
+Dazu muss die aktuelle Jar heruntergeladen werden, die auf der Kursseite bereitgestellt wird.
 
 Diese kann dann mit folgenden Schritten eingebunden werden:
 * Rechtsklick auf das _-core_-Projekt im Package Explorer
@@ -44,7 +44,7 @@ Diese kann dann mit folgenden Schritten eingebunden werden:
 * `Add External JARs` im Reiter `Libraries` klicken und die EEA-Jar auswählen
 * Zum Schluss im Reiter `Order and Export` das Häkchen für die Jar setzen
 
-Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können [hier (noch nicht vorhanden)](TODO) heruntergeladen und dann im gleichen Menü gesetzt werden.
+Optional können zusätzlich noch Javadocs hinzugefügt werden. Diese können ebenfalls auf der Kursseite heruntergeladen und dann im gleichen Menü gesetzt werden.
 
 ## Ausführung
 Die Main-Methode zum Ausführen des Projekts befindet sich im _-desktop_-Projekt (standardmäßig unter dem Namen "DesktopLauncher").  
