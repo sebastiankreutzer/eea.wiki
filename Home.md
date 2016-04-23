@@ -16,6 +16,5 @@ EEA2 ist der Nachfolger des von Alexander Jandousek und Timo Bähr entwickelten 
 * [Unit Tests](Unit-Tests)
 * [Export und Weitergabe eines EEA Projekts](Export und Weitergabe eines EEA Projekts)
 
-
-### Über libGDX
+## Über libGDX
 libGDX ist ein sehr umfangreiches und mächtiges Spiele Framework. Es unterstützt neben unterschiedlichen Betriebssystemen auch mehrere Platformen. Es bietet Rendering mittels OpenGL für Windows und Linux sowie WebGL für Android oder Browser, Wiedergabe von Audiodateien, Laden von einer Reihe von unterschiedlichen Datentypen und Assets, Verarbeiten von Input und Netzwerkhandlings. Somit ist LibGDX ein Rundumpaket zum Erstellen von umfangreichen Spielen.
